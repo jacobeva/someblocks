@@ -13,6 +13,8 @@ clean:
 install: output
 	mkdir -p $(DESTDIR)$(PREFIX)/bin
 	install -m 0755 someblocks $(DESTDIR)$(PREFIX)/bin/someblocks
+	install -m 0755 blocks-battery $(DESTDIR)$(PREFIX)/bin/blocks-battery
+	install -m 0755 blocks-mail $(DESTDIR)$(PREFIX)/bin/blocks-mail
 	mkdir -p $(DESTDIR)$(MANPREFIX)/man1
 	install -m 0644 someblocks.1 $(DESTDIR)$(MANPREFIX)/man1/someblocks.1
 uninstall:
