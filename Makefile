@@ -2,10 +2,8 @@ PREFIX ?= /usr/local
 MANPREFIX ?= $(PREFIX)/share/man
 CC ?= cc
 
-output: someblocks.c blocks.def.h blocks.h
+output: someblocks.c blocks.h
 	${CC}  someblocks.c $(LDFLAGS) -o someblocks
-blocks.h:
-	cp blocks.def.h $@
 
 
 clean:
